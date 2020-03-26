@@ -1,6 +1,3 @@
-
-## Steps involved in creating this project
-
 1. Create react app using npm instead of yarn. Yarn does not work with github actions because yarn does not create `package-lock.json`.
 
     ```shell script
