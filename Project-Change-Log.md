@@ -1,4 +1,4 @@
-# Milestone 1
+# Milestone 1 - Apr 1, 2020
 
   Launching a stable version of static pages with PWA support.
 
