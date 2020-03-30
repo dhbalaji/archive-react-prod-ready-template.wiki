@@ -1,4 +1,4 @@
-# Milestone 1 - Apr 1, 2020
+# Timeline of changes in the react static pages with github actions template
 
   Launching a stable version of static pages with PWA support.
 
